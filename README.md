@@ -1,4 +1,4 @@
-# Omnitrix
+# Omnitrix-App-Laucher
 
 A custom application launcher for [Quickshell](https://quickshell.org/), written in QML. Built for Hyprland/Wayland, with a glass-style look and wallpaper-driven colors.
 
@@ -7,7 +7,7 @@ A custom application launcher for [Quickshell](https://quickshell.org/), written
   <img src="images/img2.png" alt="Omnitrix launcher - screenshot 2" width="48%">
 </p>
 
-> Screenshots live in the `images/` folder: `images/img1.png` and `images/img2.png`.
+
 
 ## Demo
 
