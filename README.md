@@ -9,11 +9,18 @@ A custom application launcher for [Quickshell](https://quickshell.org/), written
 
 > Screenshots live in the `images/` folder: `images/img1.png` and `images/img2.png`.
 
+## Demo
+
+Click the preview to watch the full-quality screen recording, including the spin animation.
+
+[![Omnitrix demo](images/demo.gif)](live-demos/demo.mp4)
+
 ---
 
 ## Features
 
 - Fast app launcher built on Quickshell + QML
+- **Omnitrix-style spin animation**: the dial spins as the launcher opens and as you move through apps, inspired by the Omnitrix watch
 - Glass-style UI with a themeable color system
 - Colors loaded from `colors.json`, so they can follow your wallpaper palette
 - Favorites pinned via `favorites.json`
