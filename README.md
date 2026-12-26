@@ -72,3 +72,5 @@ bind = SUPER, SPACE, exec, qs -c omnitrix
 ## License
 
 Add a license of your choice (MIT is a common default for dotfiles and configs).
+
+Custom app icons: in progress.
