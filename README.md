@@ -1,4 +1,4 @@
-# Omnitrix-App-Laucher
+# Omnitrix-App-Launcher
 
 A custom application launcher for [Quickshell](https://quickshell.org/), written in QML. Built for Hyprland/Wayland, with a glass-style look and wallpaper-driven colors.
 
@@ -71,6 +71,4 @@ bind = SUPER, SPACE, exec, qs -c omnitrix
 
 ## License
 
-Add a license of your choice (MIT is a common default for dotfiles and configs).
-
-Custom app icons: in progress.
+MIT. See [LICENSE](LICENSE).
